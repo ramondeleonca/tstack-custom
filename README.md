@@ -16,6 +16,7 @@ for writing, plans, and research.
 | `takeover` | "take over" | Finishes someone else's PR or branch and keeps their credit. |
 | `babysit-pr` | "babysit" | Watches a PR through CI and review bots. |
 | `modernize` | "modernize" | Rebases an old PR and decides if it should still exist. |
+| `catch-up` | "catch me up" | Checks if an old thread is still needed: drops it cleanly, or modernizes it and gives a 15-second ELI5. |
 | `leaving-pr-comments` | (automatic) | Formats comments posted on your behalf. |
 
 ## Non-code skills
